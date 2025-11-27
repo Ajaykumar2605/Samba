@@ -1,4 +1,4 @@
-amba Server Installation & Configuration Guide
+Samba Server Installation & Configuration Guide
 ===============================================
 
 1. Install Required Packages:
